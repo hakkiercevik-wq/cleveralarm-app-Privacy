@@ -1,6 +1,6 @@
 # Gizlilik Politikası
 
-**Son Güncelleme: 19 Eylül 2026**
+**Son Güncelleme: 28 Kasım 2026**
 
 ## CleverAlarm Uygulaması
 
@@ -50,7 +50,7 @@ Bu ses dosyaları uygulama tarafından internete yüklenmez.
 
 ⚠️ Bu uygulama aşağıdaki durumlarda internet bağlantısı kullanabilir:
 
-- Reklamların yüklenmesi (Google AdMob ve aracılık ağları, örn. Unity Ads)
+- Reklamların yüklenmesi (Google AdMob ve aracılık ağları, örn. Unity Ads, InMobi)
 - Kullanım ölçümü (Google Analytics for Firebase)
 - Çökme/hata raporlama (Firebase Crashlytics)
 - Uzaktan yapılandırma (Firebase Remote Config)
